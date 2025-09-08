@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <ul>
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#projects">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HEADER ===== -->
+  <header id="home">
+    <img src="ZONOR.jpg" alt="Photo de profil" class="profile-pic">
+    <h1>Bienvenue sur mon Portfolio</h1>
+    <p>Je suis Ayité Marcel AYITE ZONOR, développeur web niveau débutant passionné par la création de sites modernes et interactifs.</p>
+    <a href="AYITE ZONOR.pdf" download class="btn">📄 Télécharger mon CV</a>
+  </header>
+
+  <!-- ===== COMPÉTENCES ===== -->
+  <section id="skills" class="skills">
+    <h2>Mes Compétences</h2>
+
+    <!-- Hard Skills -->
+    <h3>💻 Hard Skills</h3>
+    <div class="skill">
+      <p>HTML</p>
+      <div class="skill-bar"><span style="width: 40%"></span></div>
+    </div>
+    <div class="skill">
+      <p>CSS</p>
+      <div class="skill-bar"><span style="width: 35%"></span></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="skill-bar"><span style="width: 35%"></span></div>
+    </div>
+
+    <!-- Soft Skills -->
+    <h3>🤝 Soft Skills</h3>
+    <div class="skill">
+      <p>Communication</p>
+      <div class="skill-bar"><span style="width: 85%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Esprit d’équipe</p>
+      <div class="skill-bar"><span style="width: 90%"></span></div>
+    </div>
+    <div class="skill">
+      <p>Leadership</p>
+      <div class="skill-bar"><span style="width: 95%"></span></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS ===== -->
+  <section id="projects" class="projects">
+    <h2>Mes Réalisations & Projets</h2>
+    <div class="projects-container">
+
+      <!-- Projet 1 -->
+      <div class="project-card">
+        <h3>Calculateur de prêt hypothécaire</h3>
+        <p>Application web qui calcule les mensualités d’un prêt.</p>
+        <button class="btn open-modal" data-target="modal1">Voir le projet</button>
+      </div>
+
+      <!-- Projet 2 -->
+      <div class="project-card">
+        <h3>Affichage de l'heure en temps réel</h3>
+        <p>Application qui affiche l'heure et se met à jour chaque seconde.</p>
+        <button class="btn open-modal" data-target="modal2">Voir le projet</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== MODALES ===== -->
+  <!-- Projet 1 -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Calculateur de prêt hypothécaire</h3>
+      <img src="calculateur.png" alt="Capture projet 1">
+    </div>
+  </div>
+
+  <!-- Projet 2 -->
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Affichage de l'heure en temps réel</h3>
+      <img src="Temps reel.png" alt="Capture projet 2">
+    </div>
+  </div>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <h2>Contactez-moi</h2>
+    <form>
+      <input type="text" placeholder="Votre nom" required>
+      <input type="email" placeholder="Votre email" required>
+      <textarea rows="5" placeholder="Votre message" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>Designed by <span class="highlight">[Ayité Marcel AYITE ZONOR]</span> - 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
